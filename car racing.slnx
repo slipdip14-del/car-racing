@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="flappybird.vcxproj" Id="83756612-6119-4149-8409-5d67e5c16fd8" />
+</Solution>
